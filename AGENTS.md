@@ -1,8 +1,8 @@
 # Power Diagnostics Workspace Guidelines
 
 ## Theme & Color Scheme
-- All page hero headers and action buttons MUST strictly use **Theme Blue**: `linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%)`.
-- Contrast text and icons on Theme Blue backgrounds MUST always be `#ffffff`.
+- All page hero headers and action buttons MUST strictly use **Theme Navy** (matches the logo): `linear-gradient(135deg, #0f375b 0%, #0a2742 100%)`.
+- Contrast text and icons on Theme Navy backgrounds MUST always be `#ffffff`.
 - Third-party social icons (WhatsApp, LinkedIn, Facebook, Instagram) retain their standard brand colors.
 
 ## C# Backend Architecture & File Standards
